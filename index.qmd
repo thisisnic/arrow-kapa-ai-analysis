@@ -54,6 +54,8 @@ avg_daily_questions <- total_questions / as.numeric(diff(date_range))
 
 # Summary
 
+This report summarises user questions asked from 23rd June - 23rd September.
+
 ::: {.callout-important}
 ## Key Findings
 
